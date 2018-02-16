@@ -1,3 +1,7 @@
+Notes before running locally:
+Make sure to have cocoa pods installed.
+Updated paths in the 2 .xcconfig files to match your system.
+
 Links:
 
 Xcode setup: 
